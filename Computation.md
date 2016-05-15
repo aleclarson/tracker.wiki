@@ -6,8 +6,8 @@ Typically, you should use `Tracker.autorun` instead of constructing a `Tracker.C
 func: Function
 async: [ Boolean, Void ]
 keyPath: [ String, Void ]
-parent: Computation
 onError: [ Function, Void ]
+parent: [ Computation, Void ]
 ```
 
 ### Usage
