@@ -7,7 +7,7 @@ func: Function
 async: [ Boolean, Void ]
 keyPath: [ String, Void ]
 onError: [ Function, Void ]
-parent: [ Computation, Void ]
+parent: [ Tracker.Computation, Void ]
 ```
 
 ### Usage
